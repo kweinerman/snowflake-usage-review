@@ -1,0 +1,6 @@
+name: snowflake-usage-review-app
+channels:
+  - snowflake
+dependencies:
+  - altair
+  - pandas
